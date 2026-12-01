@@ -1,0 +1,23 @@
+
+word,historical_form,language,relation,period,source,notes
+woman,wīfmann,Old English,inherited_from,Old English,Wiktionary,Historical compound
+school,scole,Middle English,inherited_from,Middle English,Wiktionary,
+school,scōl,Old English,inherited_from,Old English,Wiktionary,
+school,*skōla,Proto-Germanic,inherited_from,Proto-Germanic,Wiktionary,Reconstructed form
+cat,cat,Middle English,inherited_from,Middle English,Wiktionary,
+cat,catt,Old English,inherited_from,Old English,Wiktionary,
+cat,*kattu,Proto-West Germanic,inherited_from,Proto-West Germanic,Wiktionary,Reconstructed form
+cat,*kattuz,Proto-Germanic,inherited_from,Proto-Germanic,Wiktionary,Reconstructed form
+family,familia,Latin,borrowed_from,Latin,Etymonline,Latin source of the English word
+make,maken,Middle English,inherited_from,Middle English,Etymonline,Historical English form
+make,macian,Old English,inherited_from,Old English,Etymonline,Old English source
+make,*makōjanan,Proto-West Germanic,inherited_from,Proto-West Germanic,Etymonline,Reconstructed form
+people,peple,Anglo-Norman,borrowed_from,Anglo-Norman,OED; Etymonline,French source of the English word
+people,pople,Old French,historical_form,Old French,Etymonline,Earlier French form
+people,populus,Latin,developed_from,Latin,Etymonline; OED,Latin source; deeper origin uncertain
+money,monie,Middle English,historical_form,Middle English,Etymonline,Historical English form
+money,monoie,Old French,borrowed_from,Old French,Etymonline,French source
+money,monēta,Latin,developed_from,Latin,Etymonline,Latin source
+
+
+

@@ -1,0 +1,7 @@
+target_word,related_word,relation,source,note
+cat,catlike,derivation,Manual,Formed with suffix -like
+cat,wildcat,compounding,Manual,Compound word
+cat,housecat,compounding,Manual,Compound word
+cat,cattery,derivation,Manual,Formed with suffix -ery
+cat,catnip,compounding,Manual,Compound word
+cat,catfish,compounding,Manual,Compound word

@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+*.iml
+
+# Large databases
+database/etymology.db
+/etymology.db
+data/etymology.csv.gz
+
+# Local libraries
+lib/
+
+# Temporary graph files
+graph.html
+visualizer/etymology_graph.html
+
+# Backup files
+graph/*backup*.py
+graph/*before_changes*.py
+
+# Local test and inspection scripts
+/check_*.py
+/test_*.py
+/inspect_*.py
+/create_demo_database.py
+/import_data.py

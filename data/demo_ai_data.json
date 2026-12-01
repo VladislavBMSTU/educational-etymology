@@ -1,0 +1,785 @@
+{
+    "cat": {
+        "word": "cat",
+        "meaning": [
+            {
+                "part_of_speech": "noun",
+                "definition": "A small domesticated carnivorous mammal"
+            }
+        ],
+        "etymology": "The word 'cat' in English is derived from the Proto-West Germanic form *kattu, which in turn is inherited from the Proto-Germanic form *kattuz. This etymology is supported by the historical forms recorded in the graph data and the Wiktionary etymology.",
+        "origin": "Proto-Germanic *kattuz",
+        "uncertainty": "The exact route of borrowing or the specific source language for the Proto-West Germanic and Proto-Germanic forms is uncertain. The evidence suggests a possible connection to Afroasiatic languages, but this is not definitively proven.",
+        "evidence_note": "The etymology is supported by the dictionary definition, the Wiktionary etymology, and the historical forms provided in the graph data.",
+        "sources": {
+            "dictionary": [
+                {
+                    "part_of_speech": "noun",
+                    "definition": "A small domesticated carnivorous mammal",
+                    "source": "Oxford Learner's Dictionaries"
+                }
+            ],
+            "wiktionary_etymology": [
+                "From , , from , , from , from , generally thought to be from (c. 350, Palladius), from (c. 75 , Martial), possibly from an language. . A loan from Afroasiatic into Indo-European would roughly match how the animal itself spread, as genetic studies suggest domestic cats first began to spread out of the Near East / Fertile Crescent during the Neolithic, especially after they became popular and domesticated in Egypt 4000 years ago;<!-- (Evidence of domesticated cats in Cyprus 9500 years ago and many subsequent sources refer to Barabra (Nubian) and \"Nouba\" (Nobiin) as possible sources or cognates, but M. Lionel Bender says the Nubian word is a loan from , which has long been thought to be non-Arabic in origin. Jean-Paul Savignac suggests the Latin word is from an Egyptian precursor of suffixed with feminine , but John Huehnergard says \"the source [...] was clearly not Egyptian itself, where no analogous form is attested.\" Kroonen says the word must have existed in Germanic from a very early date, as it shows morphological alternations, and suggests that it might have been borrowed from Uralic, compare and from . Related to , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , and , , , , , , , , , , , , , , , , , as well as , , , , and from the same ultimate source , , , , , , , and more distantly , , , , , alongside dialectal Maghrebi Arabic (from Berber, probably from Latin).",
+                "From , derived from the program's function of concatenating files. Compare .",
+                "Abbreviations."
+            ],
+            "manual_history": [
+                {
+                    "historical_form": "cat",
+                    "language": "Middle English",
+                    "relation": "inherited_from",
+                    "period": "Middle English",
+                    "source": "Wiktionary",
+                    "notes": ""
+                },
+                {
+                    "historical_form": "catt",
+                    "language": "Old English",
+                    "relation": "inherited_from",
+                    "period": "Old English",
+                    "source": "Wiktionary",
+                    "notes": ""
+                },
+                {
+                    "historical_form": "*kattu",
+                    "language": "Proto-West Germanic",
+                    "relation": "inherited_from",
+                    "period": "Proto-West Germanic",
+                    "source": "Wiktionary",
+                    "notes": "Reconstructed form"
+                },
+                {
+                    "historical_form": "*kattuz",
+                    "language": "Proto-Germanic",
+                    "relation": "inherited_from",
+                    "period": "Proto-Germanic",
+                    "source": "Wiktionary",
+                    "notes": "Reconstructed form"
+                }
+            ],
+            "graph": {
+                "nodes": [
+                    {
+                        "id": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "label": "cat",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "mTBrRG8FWv6FDbcZtFXrYw",
+                        "label": "*kattu\n(Proto-West Germanic)",
+                        "language": "Proto-West Germanic",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "y2s2InBkV6Wfh5Er8D-fZA",
+                        "label": "*kattuz\n(Proto-Germanic)",
+                        "language": "Proto-Germanic",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "tfB8TgbUXH2_L7G5jiuOpQ",
+                        "label": "cat\n(Middle English)",
+                        "language": "Middle English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "3iQyicY1W26pF898jDEMNw",
+                        "label": "catt\n(Old English)",
+                        "language": "Old English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "o3HdCue3VNysjBBUxZxHPA",
+                        "label": "cattus\n(Late Latin)",
+                        "language": "Late Latin",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "-xc1CeE7UByc92CLqJOG5g",
+                        "label": "catta\n(Latin)",
+                        "language": "Latin",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "catlike",
+                        "label": "catlike",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "wildcat",
+                        "label": "wildcat",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "housecat",
+                        "label": "housecat",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "cattery",
+                        "label": "cattery",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "catnip",
+                        "label": "catnip",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "catfish",
+                        "label": "catfish",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    }
+                ],
+                "edges": [
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "mTBrRG8FWv6FDbcZtFXrYw",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "tfB8TgbUXH2_L7G5jiuOpQ",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "3iQyicY1W26pF898jDEMNw",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "y2s2InBkV6Wfh5Er8D-fZA",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "o3HdCue3VNysjBBUxZxHPA",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "-xc1CeE7UByc92CLqJOG5g",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "catlike",
+                        "relation": "derivation"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "wildcat",
+                        "relation": "compounding"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "housecat",
+                        "relation": "compounding"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "cattery",
+                        "relation": "derivation"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "catnip",
+                        "relation": "compounding"
+                    },
+                    {
+                        "source": "Hwq0PRMgW6qyHkoNUIaqBA",
+                        "target": "catfish",
+                        "relation": "compounding"
+                    },
+                    {
+                        "source": "mTBrRG8FWv6FDbcZtFXrYw",
+                        "target": "y2s2InBkV6Wfh5Er8D-fZA",
+                        "relation": "inherited_from"
+                    }
+                ]
+            }
+        },
+        "generated_with": "qwen2.5:7b"
+    },
+    "school": {
+        "word": "school",
+        "meaning": [
+            {
+                "part_of_speech": "noun",
+                "definition": "An institution where children or students are educated (supported by the dictionary definition)"
+            }
+        ],
+        "etymology": "The word 'school' traces back to the Proto-Indo-European root *seǵʰ-, which is related to the concept of leisure or free time. This root evolved into *skulō in Proto-Germanic, which further developed into scōl in Old English and scole in Middle English. The word was borrowed into Latin as schola, which was used to refer to a place of learning, and this form was later borrowed back into English as 'school' in the modern sense.",
+        "origin": "Proto-Indo-European",
+        "uncertainty": "The exact path of the word from Proto-Indo-European to Old English is not fully clear, and the relationship between *skulō and scōl is not explicitly detailed in the provided evidence.",
+        "evidence_note": "The etymology is supported by the dictionary definition, the historical forms in Middle English and Old English, and the Proto-Indo-European root. The graph data provides additional connections but does not fully explain the path of the word.",
+        "sources": {
+            "dictionary": [
+                {
+                    "part_of_speech": "noun",
+                    "definition": "An institution where children or students are educated",
+                    "source": "Oxford Learner's Dictionaries"
+                }
+            ],
+            "wiktionary_etymology": [
+                "thumb|Elementary school From , from , from , from , , from , from . . Compare , (, ), , , , , . Influenced in some senses by , from . See . Related also to , , .",
+                "From , , from , from , , from , from . Cognate with , . ."
+            ],
+            "manual_history": [
+                {
+                    "historical_form": "scole",
+                    "language": "Middle English",
+                    "relation": "inherited_from",
+                    "period": "Middle English",
+                    "source": "Wiktionary",
+                    "notes": ""
+                },
+                {
+                    "historical_form": "scōl",
+                    "language": "Old English",
+                    "relation": "inherited_from",
+                    "period": "Old English",
+                    "source": "Wiktionary",
+                    "notes": ""
+                },
+                {
+                    "historical_form": "*skōla",
+                    "language": "Proto-Germanic",
+                    "relation": "inherited_from",
+                    "period": "Proto-Germanic",
+                    "source": "Wiktionary",
+                    "notes": "Reconstructed form"
+                }
+            ],
+            "graph": {
+                "nodes": [
+                    {
+                        "id": "WX2P6hdBVzKRcYBVZsE66g",
+                        "label": "school",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "nyGocETPWceaXT0qcPSjOg",
+                        "label": "scole\n(Middle English)",
+                        "language": "Middle English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "FWhsccJ2Vi2ilw8Dynuhgw",
+                        "label": "scōl\n(Old English)",
+                        "language": "Old English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "ItYRf8DkV-ijWjqmrgNv_Q",
+                        "label": "*skōla\n(Proto-Germanic)",
+                        "language": "Proto-Germanic",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "mY6WH2JzWjyucQCr5Too4A",
+                        "label": "scole\n(Middle Dutch)",
+                        "language": "Middle Dutch",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "FeinSyTGXU6jH9fTYgGCug",
+                        "label": "*scola\n(Old Dutch)",
+                        "language": "Old Dutch",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "9ZkiQOJLVcm2oExSOLSwoA",
+                        "label": "*skulō\n(Proto-Germanic)",
+                        "language": "Proto-Germanic",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "TVBwfIRSWhCu4g6OmoamBA",
+                        "label": "*(s)kʷel-\n(Proto-Indo-European)",
+                        "language": "Proto-Indo-European",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "HkOs5hW9Ub6XObAjn-2V5A",
+                        "label": "shoal\n(English)",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "MceDR01GUb-o3aUdT9sgTQ",
+                        "label": "schola\n(Late Latin)",
+                        "language": "Late Latin",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "h2bCqW1vW6Ch13BIgl0utg",
+                        "label": "σχολεῖον\n(Ancient Greek)",
+                        "language": "Ancient Greek",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "XPU8NfL-U8C4BGkW-r7IbA",
+                        "label": "*seǵʰ-\n(Proto-Indo-European)",
+                        "language": "Proto-Indo-European",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "jQWiLDSnVByPZcePb9DuPw",
+                        "label": "schola\n(English)",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "CKYd_23KV0S0DjOkWUh4Ag",
+                        "label": "shul\n(English)",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    }
+                ],
+                "edges": [
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "nyGocETPWceaXT0qcPSjOg",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "FWhsccJ2Vi2ilw8Dynuhgw",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "ItYRf8DkV-ijWjqmrgNv_Q",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "mY6WH2JzWjyucQCr5Too4A",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "FeinSyTGXU6jH9fTYgGCug",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "9ZkiQOJLVcm2oExSOLSwoA",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "TVBwfIRSWhCu4g6OmoamBA",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "HkOs5hW9Ub6XObAjn-2V5A",
+                        "relation": "doublet_with"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "MceDR01GUb-o3aUdT9sgTQ",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "h2bCqW1vW6Ch13BIgl0utg",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "XPU8NfL-U8C4BGkW-r7IbA",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "jQWiLDSnVByPZcePb9DuPw",
+                        "relation": "doublet_with"
+                    },
+                    {
+                        "source": "WX2P6hdBVzKRcYBVZsE66g",
+                        "target": "CKYd_23KV0S0DjOkWUh4Ag",
+                        "relation": "doublet_with"
+                    },
+                    {
+                        "source": "nyGocETPWceaXT0qcPSjOg",
+                        "target": "FWhsccJ2Vi2ilw8Dynuhgw",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "FWhsccJ2Vi2ilw8Dynuhgw",
+                        "target": "ItYRf8DkV-ijWjqmrgNv_Q",
+                        "relation": "inherited_from"
+                    }
+                ]
+            }
+        },
+        "generated_with": "qwen2.5:7b"
+    },
+    "woman": {
+        "word": "woman",
+        "meaning": [
+            {
+                "part_of_speech": "noun",
+                "definition": "An adult female human being"
+            }
+        ],
+        "etymology": "The word 'woman' is derived from Old English 'wīfmann', a compound of 'wīf' (meaning 'female') and 'mann' (meaning 'man' or 'human'). This compound structure is similar to constructions found in other Germanic languages, indicating a shared etymological origin. The pronunciation of the singular form began to change in western England in the 13th century, with the vowel sound rounding under the influence of the 'w'. The modern spelling 'women' for the plural form, analogous to the singular, is attested from the 15th century.",
+        "origin": "Old English",
+        "uncertainty": "The exact pronunciation changes and the full historical usage of the word in Middle English are not fully documented in the provided evidence.",
+        "evidence_note": "The etymology is supported by the historical forms and the Wiktionary etymology text, while the dictionary definition is directly cited.",
+        "sources": {
+            "dictionary": [
+                {
+                    "part_of_speech": "noun",
+                    "definition": "An adult female human being",
+                    "source": "Oxford Learner's Dictionaries"
+                }
+            ],
+            "wiktionary_etymology": [
+                "From , from earlier , , from , a compound of . Cognate with , , . Similar construction can be found in (from and , literally \"woman human\") and . The current pronunciation of the first vowel of the singular began to appear in western England in the 13th century under the rounding influence of the w, though the older pronunciation with (→ modern ) remained in use into the 15th century. Though the vowel of the plural was sometimes also altered to (→ modern ) by the 14th century, pronunciation with ultimately won out there, possibly under the influence of pairs like foot–feet. Some speakers (especially of or ) reinnovated pronunciation of the plural with . The modern spelling women for the plural, analogous to the singular, is attested from the 15th century. In the 16th and 17th centuries, the pronunciation of the singular sometimes drifted even further back towards or (→ modern ) and the plural even further forward towards , leading to comparisons of the words to \"woe man\" or \"we men\".)"
+            ],
+            "manual_history": [
+                {
+                    "historical_form": "wīfmann",
+                    "language": "Old English",
+                    "relation": "inherited_from",
+                    "period": "Old English",
+                    "source": "Wiktionary",
+                    "notes": "Historical compound"
+                }
+            ],
+            "graph": {
+                "nodes": [
+                    {
+                        "id": "LPueBL33VeWrqTtf1Q93gQ",
+                        "label": "woman",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "tlvi-PHVWki7X_-0QPGbWw",
+                        "label": "woman\n(Middle English)",
+                        "language": "Middle English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "CGjb01g_XMOMLeZ-K7tNPg",
+                        "label": "wīfmann\n(Old English)",
+                        "language": "Old English",
+                        "relation": "",
+                        "type": ""
+                    }
+                ],
+                "edges": [
+                    {
+                        "source": "LPueBL33VeWrqTtf1Q93gQ",
+                        "target": "tlvi-PHVWki7X_-0QPGbWw",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "tlvi-PHVWki7X_-0QPGbWw",
+                        "target": "CGjb01g_XMOMLeZ-K7tNPg",
+                        "relation": "inherited_from"
+                    }
+                ]
+            }
+        },
+        "generated_with": "qwen2.5:7b"
+    },
+    "family": {
+        "word": "family",
+        "meaning": [],
+        "etymology": "The English word 'family' is derived from the Latin 'familia', which was borrowed into English. The etymology is supported by the historical form 'familia' recorded in the manually documented historical forms and the graph data showing a borrowing relationship.",
+        "origin": "Latin 'familia'",
+        "uncertainty": "The exact historical context and date of the borrowing are not provided in the supplied evidence.",
+        "evidence_note": "The manually recorded historical forms and the graph data support the etymology.",
+        "sources": {
+            "dictionary": [],
+            "wiktionary_etymology": [
+                "thumb|The Russian Imperial family in 1913 From Late , from . Displaced native and '. ."
+            ],
+            "manual_history": [
+                {
+                    "historical_form": "familia",
+                    "language": "Latin",
+                    "relation": "borrowed_from",
+                    "period": "Latin",
+                    "source": "Etymonline",
+                    "notes": "Latin source of the English word"
+                }
+            ],
+            "graph": {
+                "nodes": [
+                    {
+                        "id": "4CBKvj90XZq3RZPzz2pf2g",
+                        "label": "family",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "manual:family:0:Latin:familia",
+                        "label": "familia\n(Latin)",
+                        "language": "Latin",
+                        "relation": "",
+                        "type": ""
+                    }
+                ],
+                "edges": [
+                    {
+                        "source": "4CBKvj90XZq3RZPzz2pf2g",
+                        "target": "manual:family:0:Latin:familia",
+                        "relation": "borrowed_from"
+                    }
+                ]
+            }
+        },
+        "generated_with": "qwen2.5:7b"
+    },
+    "make": {
+        "word": "make",
+        "meaning": [],
+        "etymology": "The word 'make' can be traced back to Proto-West Germanic *makōjanan, which is inherited through Old English macian and Middle English maken. The word is related to various forms in other Germanic languages, indicating a shared Proto-Germanic origin. The exact meaning and usage in its earliest forms are unclear, but it is likely that the core meaning of 'to make' or 'to do' was present from the beginning.",
+        "origin": "Proto-West Germanic *makōjanan",
+        "uncertainty": "The exact meaning and usage in Proto-West Germanic and Old English are uncertain. The origin of the word is also marked as unclear in the provided evidence.",
+        "evidence_note": "The etymology is supported by the historical forms and the connections in the graph data, which trace the word back to Proto-West Germanic. The relationship with other Germanic languages is noted as cognate.",
+        "sources": {
+            "dictionary": [],
+            "wiktionary_etymology": [
+                "From , , from , from , from , from , from , or . Related to . Cognate with , , , , , , , , , , , , , , , , , , ; also probably , , , , , , , , , , , .",
+                "From , , , from , from , from , from . Reinforced by . Cognate with , , . .",
+                ".",
+                "Origin unclear."
+            ],
+            "manual_history": [
+                {
+                    "historical_form": "maken",
+                    "language": "Middle English",
+                    "relation": "inherited_from",
+                    "period": "Middle English",
+                    "source": "Etymonline",
+                    "notes": "Historical English form"
+                },
+                {
+                    "historical_form": "macian",
+                    "language": "Old English",
+                    "relation": "inherited_from",
+                    "period": "Old English",
+                    "source": "Etymonline",
+                    "notes": "Old English source"
+                },
+                {
+                    "historical_form": "*makōjanan",
+                    "language": "Proto-West Germanic",
+                    "relation": "inherited_from",
+                    "period": "Proto-West Germanic",
+                    "source": "Etymonline",
+                    "notes": "Reconstructed form"
+                }
+            ],
+            "graph": {
+                "nodes": [
+                    {
+                        "id": "7mYO43p7Xpq2aZ_zU3PQTw",
+                        "label": "make",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "manual:make:0:Middle English:maken",
+                        "label": "maken\n(Middle English)",
+                        "language": "Middle English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "manual:make:1:Old English:macian",
+                        "label": "macian\n(Old English)",
+                        "language": "Old English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "manual:make:2:Proto-West Germanic:*makōjanan",
+                        "label": "*makōjanan\n(Proto-West Germanic)",
+                        "language": "Proto-West Germanic",
+                        "relation": "",
+                        "type": ""
+                    }
+                ],
+                "edges": [
+                    {
+                        "source": "7mYO43p7Xpq2aZ_zU3PQTw",
+                        "target": "manual:make:0:Middle English:maken",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "manual:make:0:Middle English:maken",
+                        "target": "manual:make:1:Old English:macian",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "manual:make:1:Old English:macian",
+                        "target": "manual:make:2:Proto-West Germanic:*makōjanan",
+                        "relation": "inherited_from"
+                    }
+                ]
+            }
+        },
+        "generated_with": "qwen2.5:7b"
+    },
+    "road": {
+        "word": "road",
+        "meaning": [],
+        "etymology": "The word 'road' in English is derived from the Old English 'rād', which is part of a broader Indo-European linguistic family. The Proto-Indo-European root '*reydʰ-' is the earliest known form, from which various languages, including Old English, derived words meaning 'way' or 'path'. The current primary meaning of 'road' as a 'street, way for traveling' likely arose through reinterpretation of the word, possibly as a tautological compound.",
+        "origin": "Proto-Indo-European '*reydʰ-'",
+        "uncertainty": "The exact path of the word's evolution from Proto-Indo-European to Old English and the precise meaning in each stage is not fully documented. The current primary meaning of 'road' as a 'street, way for traveling' is a later development.",
+        "evidence_note": "The etymology is supported by the graph data showing the connections between 'road' and its Proto-Indo-European root '*reydʰ-'. The note on the current meaning is based on the provided Wiktionary etymology text.",
+        "sources": {
+            "dictionary": [],
+            "wiktionary_etymology": [
+                "From , , from , from , from , from . , acquired from . Cognates include West Frisian (paved trail/road, driveway). The current primary meaning of \"street, way for traveling\" originated relatively late — Shakespeare seemed to expect his audiences to find it unfamiliar — and probably arose through reinterpretation of as saying twice, in other words as a tautological compound."
+            ],
+            "manual_history": [],
+            "graph": {
+                "nodes": [
+                    {
+                        "id": "zOUNpQ-HWAKQgXLsQSk0zg",
+                        "label": "road",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "yErD55WQUJ2m8_B3zafWpA",
+                        "label": "rād\n(Old English)",
+                        "language": "Old English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "b_luiRfkU1qJ1fMyccj5Sg",
+                        "label": "*raidu\n(Proto-West Germanic)",
+                        "language": "Proto-West Germanic",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "Npey-w3qUZmCTf5pHuDwag",
+                        "label": "*raidō\n(Proto-Germanic)",
+                        "language": "Proto-Germanic",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "MQsz2SLwURqJZioyuPM_ig",
+                        "label": "rode\n(Middle English)",
+                        "language": "Middle English",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "8FHGYxwDVDOAr4pfl2F98Q",
+                        "label": "*reydʰ-\n(Proto-Indo-European)",
+                        "language": "Proto-Indo-European",
+                        "relation": "",
+                        "type": ""
+                    },
+                    {
+                        "id": "Z9L7mJRGXLqecwD1bcXd-w",
+                        "label": "raid\n(English)",
+                        "language": "English",
+                        "relation": "",
+                        "type": ""
+                    }
+                ],
+                "edges": [
+                    {
+                        "source": "zOUNpQ-HWAKQgXLsQSk0zg",
+                        "target": "yErD55WQUJ2m8_B3zafWpA",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "zOUNpQ-HWAKQgXLsQSk0zg",
+                        "target": "MQsz2SLwURqJZioyuPM_ig",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "zOUNpQ-HWAKQgXLsQSk0zg",
+                        "target": "b_luiRfkU1qJ1fMyccj5Sg",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "zOUNpQ-HWAKQgXLsQSk0zg",
+                        "target": "Npey-w3qUZmCTf5pHuDwag",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "zOUNpQ-HWAKQgXLsQSk0zg",
+                        "target": "8FHGYxwDVDOAr4pfl2F98Q",
+                        "relation": "derived_from"
+                    },
+                    {
+                        "source": "zOUNpQ-HWAKQgXLsQSk0zg",
+                        "target": "Z9L7mJRGXLqecwD1bcXd-w",
+                        "relation": "doublet_with"
+                    },
+                    {
+                        "source": "yErD55WQUJ2m8_B3zafWpA",
+                        "target": "b_luiRfkU1qJ1fMyccj5Sg",
+                        "relation": "inherited_from"
+                    },
+                    {
+                        "source": "b_luiRfkU1qJ1fMyccj5Sg",
+                        "target": "Npey-w3qUZmCTf5pHuDwag",
+                        "relation": "inherited_from"
+                    }
+                ]
+            }
+        },
+        "generated_with": "qwen2.5:7b"
+    }
+}

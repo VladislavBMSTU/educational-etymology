@@ -1,0 +1,5 @@
+
+streamlit==1.12.0
+networkx==3.2.1
+pyvis==0.3.2
+requests==2.32.5
